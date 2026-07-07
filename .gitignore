@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Maven
+target/
+*.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Node
+node_modules/
+dist/
+unpackage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User uploaded files (运行时上传文件)
+源代码/files/

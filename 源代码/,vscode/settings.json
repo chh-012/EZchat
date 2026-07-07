@@ -1,0 +1,23 @@
+{
+  "files.encoding": "utf8",
+  "[java]": {
+    "files.encoding": "utf8"
+  },
+  "[yaml]": {
+    "files.encoding": "utf8"
+  },
+  "[properties]": {
+    "files.encoding": "utf8"
+  },
+  "java.home": "F:\\studySoft\\JDK\\JAVA\\jak-23",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-23",
+      "path": "F:\\studySoft\\JDK\\JAVA\\jak-23",
+      "default": true
+    }
+  ],
+  "maven.settingsFile": "D:\\001javaTools\\apache-maven-3.3.9\\conf\\settings.xml",
+  "maven.localRepository": "D:\\001javaTools\\mavenresp",
+  "java.compile.nullAnalysis.mode": "automatic"
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>启动页</title>
+    <style>
+      :root { color-scheme: light; }
+      body {
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "PingFang SC",
+          "Microsoft YaHei", sans-serif;
+        margin: 0;
+        padding: 40px 20px;
+        background: #f6f7fb;
+        color: #111827;
+      }
+      .card {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+        padding: 28px;
+      }
+      h1 { font-size: 20px; margin: 0 0 12px; }
+      p { margin: 0 0 18px; color: #374151; }
+      .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+      button, a.btn {
+        appearance: none;
+        border: 0;
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-weight: 600;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+      button.primary {
+        background: #2563eb;
+        color: #fff;
+      }
+      a.btn.secondary {
+        background: #eef2ff;
+        color: #1f2937;
+      }
+      code {
+        background: #f3f4f6;
+        padding: 2px 6px;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>应用启动页</h1>
+      <p>
+        当前地址：<code id="baseUrl"></code>
+      </p>
+      <div class="row">
+        <button class="primary" id="openAppBtn" type="button">打开应用</button>
+        <a class="btn secondary" id="openRootLink" href="/" target="_blank" rel="noopener">在新标签打开 /</a>
+      </div>
+    </div>
+
+    <script>
+      const baseUrl = window.location.origin;
+      document.getElementById("baseUrl").textContent = baseUrl;
+      document.getElementById("openAppBtn").addEventListener("click", () => {
+        window.open(baseUrl + "/", "_blank", "noopener");
+      });
+    </script>
+  </body>
+</html>

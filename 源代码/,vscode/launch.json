@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "SpringBoot-9090",
+      "request": "launch",
+      "mainClass": "com.example.Application",
+      "vmArgs": "-XX:TieredStopAtLevel=1 -noverify -Dspring.output.ansi.enabled=always -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8",
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole",
+      "env": {
+        "JAVA_HOME": "F:\\studySoft\\JDK\\JAVA\\jak-23"
+      }
+    }
+  ]
+}

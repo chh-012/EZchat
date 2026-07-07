@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    /* 不设全局 box-sizing，避免影响 Element UI 等组件的内部布局 */
+}
+
+/* 仅后台侧边栏使用 border-box，修复左侧导航下拉/滚动异常 */
+.el-aside,
+.el-aside * {
+    box-sizing: border-box;
+}
+
+/* 解决 Element UI 弹窗导致 body 右侧缩小的问题 */
+body.el-popup-parent--hidden {
+    padding-right: 0 !important;
+}
+
+.ml-5 {
+    margin-left: 5px;
+}
+.ml-10 {
+    margin-left: 10px;
+}
+.mr-5 {
+    margin-right: 5px;
+}
+.pd-10 {
+    padding: 10px 0;
+}
+.m-10 {
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #666;
+}
+
+.container-height{
+    min-height: calc(100vh - 70px);
+}
+/*页面过长导致没有滚动条*/
+html, body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
